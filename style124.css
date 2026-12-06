@@ -1,0 +1,151 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+ 
+    
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 70px;   
+    }
+ 
+    body {
+      font-family: "Times New Roman", serif;
+      color: white;
+      background: linear-gradient( #280333, #051044);
+      background-attachment: fixed;
+    }
+ 
+    
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 100;
+      background:#050a44;
+      padding: 22px 0;
+      
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 50px;
+    }
+    nav a {
+  padding:15px 35px;
+  border: 2px solid cyan;
+  background: transparent;
+  color: cyan;
+  font-size: 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  text-decoration: none;
+
+}
+  
+    nav a:hover,
+nav a:focus,
+nav a:active {
+  background:cyan;
+  color: rgb(0, 0, 0);
+  border-radius: 50%;              
+  corner-shape: squircle;          
+  outline: none;
+  box-shadow: 0 0 50px cyan; 
+  
+}
+ 
+    
+    #home {
+      min-height: 100vh;
+      padding: 110px 20px 40px;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(4, 200px);
+      gap: 15px;
+      justify-content: center;
+      grid-auto-rows: 200px;
+    }
+
+    .box {
+      border: 2px solid rgb(26, 132, 203);
+      padding: 4px;
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.4s ease, border-color 0.4s ease;
+      color: cyan;
+      
+    }
+    .box span { transition: color 0.4s ease; }
+    .box img {
+      width: 100%;
+      height: 90%;
+      object-fit: cover;
+      display: flex;
+      transition: transform 0.4s ease, opacity 0.5s ease;    
+    }
+ 
+    
+    .box:hover {
+      transform: scale(2.50);              
+      border-color: #57aebc; 
+      box-shadow: 0 0 25px cyan;  
+           
+    }
+    .box:hover span { color: cyan; }    
+    .box:hover img {
+      transform: rotate(360deg);
+        
+      
+    }
+ 
+    section.page {
+      min-height: 100vh;
+      padding: 100px 20px 40px;
+      text-align: center;
+      color: cyan;
+    }
+    section.page h2 { font-size: 2.2rem; margin-bottom: 20px; }
+    section.page p  { max-width: 600px; margin: 0 auto 15px; line-height: 1.6; }
+ 
+    
+ 
+    .about-card {
+      max-width: 600px;
+      margin: 30px auto 0;
+      border: 2px solid rgb(1, 124, 225);
+      padding: 25px;
+      transition: transform 0.4s ease, border-color 0.4s ease;
+      color: cyan;
+
+    }
+    .about-card:hover { transform: translateY(-8px); border-color:greenyellow; }
+
+    .contact {
+      color: aqua;
+    }
+ .skills {
+  font-size: 15px;
+ }
+ .skills-card {
+      max-width: 600px;
+      margin: 30px auto 0;
+      border: 2px solid rgb(1, 124, 225);
+      padding: 25px;
+      transition: transform 0.4s ease, border-color 0.4s ease;
+      color: cyan;
+
+    }
+    .skills-card:hover { transform: translateY(-8px); border-color:greenyellow; }
+
+  .Footer {
+    color: cyan;
+    text-align: center;
+  }
+    @media (max-width: 700px)  {
+      .gallery { grid-template-columns: repeat(2, 1fr); }
+      nav ul { gap: 20px; }
+      
+    }
+    
